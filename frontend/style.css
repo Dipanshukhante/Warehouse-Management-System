@@ -5,9 +5,14 @@
 }
 
 body {
-    background-color: #0b1120;
+    background-image: url("./background/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: white;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
 
 .navbar{
@@ -19,7 +24,7 @@ body {
 }
 
 .logo h2{
-    color: #38bdf8;
+    color: white;
     font-size: 28px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -29,12 +34,22 @@ body {
 nav{
     display: flex;
     gap: 30px;
+
 }
+
+/* .fa-solid {
+    color:#2563eb;
+} */
 
 nav a {
     color: white;
     text-decoration: none;
     font-size: 16px;
+}
+
+.logo p{
+    font-size: small;
+   color: white;
 }
 
 .login-btn{
@@ -60,7 +75,9 @@ nav a {
     display: flex;
     align-items: center;
     padding: 50px;
-    background-color: #132342;
+    background-color: rgba(2, 18, 51, 0.65);
+    height: 89.9vh;
+    width: 100%;
 }
 
 .hero-content h1 {
@@ -70,3 +87,14 @@ nav a {
     margin-bottom: 20px;
     max-width: 600px;
 }
+
+.start-btn{
+    border-radius: 35px;
+    height: 50px;
+    width: 175px;
+    background-color: rgb(28, 28, 243);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin: 30px;
+}
+
